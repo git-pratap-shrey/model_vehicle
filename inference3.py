@@ -29,7 +29,7 @@ def startmodel():
 
     print(f"Using: {VIDEO_PATH}")
 
-    FRAME_SKIP = 0
+    FRAME_SKIP = 1
     IMG_SIZE = 480
     CONF_THRES = 0.25
 
